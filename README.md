@@ -1,4 +1,7 @@
 <p align="center">
+
+<img src="docs/banner.png" alt="six-nights" width="100%" />
+
   <img src="https://img.shields.io/badge/六夜·阴体-微恐互动-black?style=flat-square" alt="六夜">
   <img src="https://img.shields.io/badge/纯静态-零依赖-00b894?style=flat-square" alt="纯静态">
   <img src="https://img.shields.io/badge/七夜-44个结局-e17055?style=flat-square" alt="44结局">
